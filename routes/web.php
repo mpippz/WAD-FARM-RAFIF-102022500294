@@ -20,3 +20,7 @@ Route::middleware('auth')->group(function () {
     Route::resource('aset', AsetController::class)->except('show');
     Route::resource('departemen', DepartemenController::class)->except('show');
 });
+Route::get('/api/Aset', function () {
+    return \App\Models\Aset::all();
+});
+
